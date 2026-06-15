@@ -1,1 +1,17 @@
-.env
+# Virtual Environments
+.venv/
+venv/Thumbs.db
+ENV/
+
+# Python bytecode (compiled files)
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Databases
+*.db
+*.sqlite3
+
+# Operating System files
+.DS_Store
