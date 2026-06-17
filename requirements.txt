@@ -131,7 +131,7 @@ wheel==0.46.3
 xdg==5
 xkit==0.0.0
 yarl==1.22.0
-yt-dlp==2026.3.17
+yt-dlp==2026.6.9
 zenmap==7.97
 zeroconf==0.148.0
 zipp==3.23.0
