@@ -133,5 +133,5 @@ xkit==0.0.0
 yarl==1.22.0
 yt-dlp==2026.3.17
 zenmap==7.97
-zeroconf==0.148.0
+zeroconf==0.149.16
 zipp==3.23.0
