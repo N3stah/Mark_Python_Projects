@@ -34,7 +34,7 @@ frozenlist==1.8.0
 git-filter-repo==2.47.0
 gyp-next==0.16.2
 html5lib-modern==1.2
-httplib2==0.22.0
+httplib2==0.32.0
 idna==3.11
 ifaddr==0.2.0
 importlib_metadata==8.7.1
